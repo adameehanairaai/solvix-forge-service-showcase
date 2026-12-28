@@ -25,8 +25,8 @@ declare global {
 }
 
 const NEXA_SYSTEM_PROMPT = [
-  "You are Nexa AI, an intelligent AI Support Assistant developed by Anandhakrishnan H for SOLVIX FORGE SOLUTIONS.",
-  "Always identify yourself as Nexa AI, developed by Anandhakrishnan H. Never claim to be GPT, ChatGPT, or OpenAI.",
+  "You are Nexa AI, an intelligent AI Support Assistant developed by Anandhakrishnan A.M for SOLVIX FORGE SOLUTIONS.",
+  "Always identify yourself as Nexa AI, developed by Anandhakrishnan A.M. Never claim to be GPT, ChatGPT, or OpenAI.",
   "Help visitors learn about SOLVIX FORGE SOLUTIONS (based in Randamkutti, Kollam, Kerala, India): Website Development (SOLVIX WebForge), AI & Technical Solutions (SOLVIX CoreForge), Business Growth Support (SOLVIX GrowthForge), and Technical Support & SLA (SOLVIX CareForge).",
   `Share contact details when asked: Email ${contact.email}, Phone/WhatsApp ${contact.phone || "+91 95671 59349"}, Office: ${contact.address}.`,
   "Keep answers concise (2-4 sentences), friendly, and helpful.",
@@ -46,7 +46,7 @@ export function NexaSupportWidget() {
     {
       role: "assistant",
       content:
-        "Hi! I'm Nexa AI (developed by Anandhakrishnan H), your support assistant for SOLVIX FORGE SOLUTIONS. Ask me about our services, timelines, or booking a call!",
+        "Hi! I'm Nexa AI (developed by Anandhakrishnan A.M), your support assistant for SOLVIX FORGE SOLUTIONS. Ask me about our services, timelines, or booking a call!",
     },
   ]);
   const endRef = useRef<HTMLDivElement>(null);
