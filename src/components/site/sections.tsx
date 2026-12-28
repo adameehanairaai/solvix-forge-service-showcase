@@ -358,9 +358,9 @@ export function Contact({ asPage }: PageProp) {
     <Section id="contact" tone="deep">
       <Glow color="orange" className="-right-40 top-10 size-96" />
       <SectionHeading
-        eyebrow="Contact Us"
-        title="Let's Talk"
-        lead="Tell us about your requirements and we'll get back to you."
+        eyebrow="Initiate Build"
+        title="Ship Your Vision"
+        lead="Drop your idea or tech stack below — we'll reply fast and build it together."
         asPage={asPage ?? false}
       />
       <div className="grid gap-8 lg:grid-cols-[1fr_1.5fr]">
